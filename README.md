@@ -1,2 +1,1 @@
-# reimagine
-Reimagine by ScientixAI
+# Reimagine by ScientixAI
